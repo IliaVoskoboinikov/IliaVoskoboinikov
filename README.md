@@ -18,9 +18,13 @@
 
 ## 👋 About me
 
-I migrated **SECRET MDM** from XML layouts to Jetpack Compose one screen at a time. For **PIG ID**, I designed a multi-module architecture that lets users record data offline and sync it in the background with WorkManager.
+I’m an Android developer with 5+ years of professional experience building apps for businesses and consumers. I work on every stage of development, from defining requirements and designing the architecture to publishing on Google Play and supporting apps after launch.
 
-I’ve published five apps on Google Play. **Coin: Yes/No** ships on Android and iOS from a shared Kotlin Multiplatform codebase. I also mentor developers and conduct technical interviews.
+I build new apps in Kotlin and modernize existing ones. I migrate screens to Jetpack Compose, make features work offline and automate testing and releases.
+
+I’ve also published five apps on Google Play and used Kotlin Multiplatform to share code between Android and iOS.
+
+I mentor developers, conduct technical interviews, speak at conferences and write about Android development.
 
 [Work experience](https://github.com/IliaVoskoboinikov/cv) · [Finance Manager source code](https://github.com/IliaVoskoboinikov/Finance-Manager)
 
