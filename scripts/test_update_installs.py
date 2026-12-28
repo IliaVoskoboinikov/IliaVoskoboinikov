@@ -88,18 +88,18 @@ class ApplyTest(unittest.TestCase):
 
 class CollectTest(unittest.TestCase):
     def test_ids_from_markers(self):
-        ids = collect_app_ids({"README.md": RU, "README.en.md": EN})
+        ids = collect_app_ids({"README.md": EN, "README.ru.md": RU})
         self.assertEqual(ids, ["soft.divan.mafia", "soft.divan.rubik_sclock"])
 
     def test_files_must_list_same_apps(self):
         en_without_timer = EN.split("| **[Timer]")[0]
         with self.assertRaises(InstallsError):
-            collect_app_ids({"README.md": RU, "README.en.md": en_without_timer})
+            collect_app_ids({"README.md": en_without_timer, "README.ru.md": RU})
 
     def test_total_marker_required(self):
         ru_without_total = RU.split("\n", 1)[1]
         with self.assertRaises(InstallsError):
-            collect_app_ids({"README.md": ru_without_total, "README.en.md": EN})
+            collect_app_ids({"README.md": EN, "README.ru.md": ru_without_total})
 
 
 if __name__ == "__main__":

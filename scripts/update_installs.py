@@ -1,4 +1,4 @@
-"""Обновляет число установок приложений из Google Play в README.md и README.en.md.
+"""Обновляет число установок приложений из Google Play в README.md и README.ru.md.
 
 Числа живут внутри маркеров, остальной README скрипт не трогает:
     <!--installs:soft.divan.mafia-->5 тыс.+<!--/installs-->
@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = {"README.md": "ru", "README.en.md": "en"}
+FILES = {"README.md": "en", "README.ru.md": "ru"}
 
 APP_MARKER = re.compile(r"<!--installs:([\w.]+)-->(.*?)<!--/installs-->")
 TOTAL_MARKER = re.compile(r"(<!--installs-total-->)(.*?)(<!--/installs-total-->)", re.S)
